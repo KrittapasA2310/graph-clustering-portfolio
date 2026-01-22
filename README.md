@@ -50,9 +50,9 @@ The primary objective is to:
 - Compute rolling correlation matrices from asset returns
 - Transform correlations into distances:
 
-  \[
+  $$
   d_{ij} = \sqrt{2(1 - \rho_{ij})}
-  \]
+  $$
 
 - Construct two network types:
   - **Minimum Spanning Tree (MST)**
@@ -103,6 +103,10 @@ Three portfolios are constructed and compared:
   - Node degree (stability strength)
   - Long-run community structure
   - Community-aware network visualizations
+
+<p align="center">
+  <img src="images/pic_community.png" width="700">
+</p>
 
 ---
 
@@ -156,6 +160,7 @@ Observation:
 The cluster-based portfolio achieves comparable returns with lower volatility and materially smaller drawdowns, resulting in the highest risk-adjusted performance among the static strategies.
 
 - Rolling Rebalanced Performance
+
 | Strategy                  | Annual Return | Annual Volatility | Sharpe Ratio | Max Drawdown |
 | ------------------------- | ------------- | ----------------- | ------------ | ------------ |
 | Rolling Cluster Portfolio | 7.75%         | **12.53%**        | **0.62**     | **-26.9%**   |
@@ -166,7 +171,17 @@ Under monthly rebalancing, the cluster-based strategy delivers lower volatility 
 
 - Community Dynamics and Regime Behavior
     - Community stability (measured via NMI) declines significantly during large portfolio drawdowns.
+
+    <p align="center">
+    <img src="images/pic_nmi_dd.png" width="700">
+    </p>
+
     - The number of detected communities decreases during crisis periods, indicating correlation convergence and diversification breakdown.
+    
+    <p align="center">
+    <img src="images/pic_countc_dd.png" width="700">
+    </p>
+
     - Structural changes in the correlation network align closely with known market stress events.
 
 - Stress and Tail Risk Analysis
